@@ -1,6 +1,6 @@
 # 时间戳
 
-MyPaste extension `com.mypaste.timestamp` (version `1.1.0`).
+MyPaste extension `com.mypaste.timestamp` (version `1.1.1`).
 
 把日期、时间或 Unix 时间戳换算成多种格式：本地时间、UTC、ISO 8601、RFC 2822、Unix 秒/毫秒、星期、ISO 周与多个时区，可逐项复制。页面里直接输入或粘贴就能换算；设置 › 时间戳打开同一个页面，剪切坞里按 Ctrl+Alt+T 也会打开它并带上当前条目。内容无法识别时说明原因。全部在本机计算，不联网。
 
