@@ -28,6 +28,12 @@ bun run build
 
 The generated `preview.html` is intentionally ignored; edit `src/preview.html` and `src/main.ts` instead.
 
+## 致谢
+
+时间换算按 POSIX 与 RFC 3339 的公开定义：https://www.rfc-editor.org/rfc/rfc3339 。本扩展没有引入第三方代码。
+
+窗口、主题与剪贴板由 MyPaste 宿主提供：https://github.com/mypaste 。
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
